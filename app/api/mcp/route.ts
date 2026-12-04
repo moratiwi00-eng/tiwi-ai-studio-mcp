@@ -1,6 +1,6 @@
 import { createMcpHandler } from 'mcp-handler';
 import { z } from 'zod';
-import { assistants, serverInstructions } from '../../src/modules/assistants';
+import { assistants, serverInstructions } from '../../../src/modules/assistants';
 
 const handler = createMcpHandler(
   (server) => {
